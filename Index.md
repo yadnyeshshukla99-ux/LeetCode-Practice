@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## array and string
 - [Merge Strings Alternately](./LeetCode/Easy/Merge%20Strings%20Alternately) - *Easy*
+
+## Uncategorized
+- [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) - *Easy*
