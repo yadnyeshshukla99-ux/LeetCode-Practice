@@ -11,3 +11,6 @@ All solved problems organized by pattern/category.
 
 ## Uncategorized
 - [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) - *Easy*
+
+## Arrays & Hashing
+- [Find Missing Elements](./LeetCode/Easy/Find%20Missing%20Elements) - *Easy*
