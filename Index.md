@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Array
+- [Greatest Common Divisor of Strings](./LeetCode/Easy/Greatest%20Common%20Divisor%20of%20Strings) - *Easy*
 - [Search Insert Position](./LeetCode/Easy/Search%20Insert%20Position) - *Easy*
 
 ## array and string
