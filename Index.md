@@ -14,3 +14,6 @@ All solved problems organized by pattern/category.
 
 ## Arrays & Hashing
 - [Find Missing Elements](./LeetCode/Easy/Find%20Missing%20Elements) - *Easy*
+
+## Graphs
+- [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) - *Easy*
